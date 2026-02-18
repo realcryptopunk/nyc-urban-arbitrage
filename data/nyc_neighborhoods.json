@@ -1,0 +1,99 @@
+{
+  "neighborhoods": [
+    {
+      "name": "Upper East Side",
+      "borough": "Manhattan",
+      "typical_cap_rate": 0.0425,
+      "median_rent_1br": 4200,
+      "median_rent_2br": 6500,
+      "investment_score": 25,
+      "characteristics": ["High-end", "Doorman buildings", "Transportation access"]
+    },
+    {
+      "name": "Upper West Side", 
+      "borough": "Manhattan",
+      "typical_cap_rate": 0.045,
+      "median_rent_1br": 4000,
+      "median_rent_2br": 6200,
+      "investment_score": 24,
+      "characteristics": ["Family-friendly", "Pre-war buildings", "Cultural attractions"]
+    },
+    {
+      "name": "Williamsburg",
+      "borough": "Brooklyn", 
+      "typical_cap_rate": 0.048,
+      "median_rent_1br": 3800,
+      "median_rent_2br": 5200,
+      "investment_score": 23,
+      "characteristics": ["Hip neighborhood", "New development", "Waterfront"]
+    },
+    {
+      "name": "Park Slope",
+      "borough": "Brooklyn",
+      "typical_cap_rate": 0.052,
+      "median_rent_1br": 3400,
+      "median_rent_2br": 4800,
+      "investment_score": 23,
+      "characteristics": ["Historic brownstones", "Family-oriented", "Strong market"]
+    },
+    {
+      "name": "Long Island City",
+      "borough": "Queens",
+      "typical_cap_rate": 0.055,
+      "median_rent_1br": 3200,
+      "median_rent_2br": 4400,
+      "investment_score": 20,
+      "characteristics": ["High-rise development", "Manhattan views", "Transportation hub"]
+    },
+    {
+      "name": "Astoria",
+      "borough": "Queens",
+      "typical_cap_rate": 0.058,
+      "median_rent_1br": 2800,
+      "median_rent_2br": 3800,
+      "investment_score": 19,
+      "characteristics": ["Diverse community", "Food scene", "Value play"]
+    },
+    {
+      "name": "Crown Heights",
+      "borough": "Brooklyn",
+      "typical_cap_rate": 0.062,
+      "median_rent_1br": 2600,
+      "median_rent_2br": 3600,
+      "investment_score": 18,
+      "characteristics": ["Gentrifying", "Good bones", "Transportation access"]
+    },
+    {
+      "name": "Bed-Stuy",
+      "borough": "Brooklyn", 
+      "typical_cap_rate": 0.058,
+      "median_rent_1br": 2700,
+      "median_rent_2br": 3700,
+      "investment_score": 19,
+      "characteristics": ["Historic character", "Ongoing gentrification", "Strong fundamentals"]
+    },
+    {
+      "name": "Mott Haven",
+      "borough": "Bronx",
+      "typical_cap_rate": 0.072,
+      "median_rent_1br": 2100,
+      "median_rent_2br": 2900,
+      "investment_score": 16,
+      "characteristics": ["Emerging market", "High cap rates", "Development potential"]
+    },
+    {
+      "name": "Financial District",
+      "borough": "Manhattan",
+      "typical_cap_rate": 0.048,
+      "median_rent_1br": 4100,
+      "median_rent_2br": 5800,
+      "investment_score": 22,
+      "characteristics": ["Business district", "Conversion opportunities", "Transit access"]
+    }
+  ],
+  "market_overview": {
+    "last_updated": "2026-02-16",
+    "data_sources": ["StreetEasy", "REBNY", "Market Research"],
+    "notes": "Cap rates and rents are 2026 estimates based on market trends"
+  }
+}

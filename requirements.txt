@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+sqlalchemy>=2.0
+alembic>=1.14
+geoalchemy2>=0.15
+psycopg2-binary>=2.9
+httpx>=0.28
+pandas>=2.2
+pydantic>=2.10
+pydantic-settings>=2.7
+python-dotenv>=1.0
+redis>=5.2
+numpy>=1.24
+python-multipart>=0.0.6
+geojson>=3.0
